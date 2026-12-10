@@ -63,7 +63,7 @@ def cta(slug, label, h, body):
  <p class="label">{label}</p>
  <h2>{h}</h2>
  <p>{body}</p>
- <p class="cta-row"><a class="btn btn-accent" href="/#listen">Play it free</a> <a class="btn btn-ghost" href="{PLAY.format(slug=slug)}">Try 7 days free on Google Play</a></p>
+ <p class="cta-row"><a class="btn btn-accent" href="/#listen">Play it free</a> <a class="btn btn-ghost" href="{PLAY.format(slug=slug)}">Try 30 days free on Google Play</a></p>
 </div>
 '''
 
@@ -251,7 +251,7 @@ page('trichotillomania-apps',
   <tr><th scope="row">Find your triggers</th><td><strong>SCAMP profile questionnaire</strong> (ComB model) across 5 trigger areas</td><td>Worked through with your therapist</td><td>From your logs</td><td>Detects the hand movement</td></tr>
   <tr><th scope="row">Education</th><td>3 modules, 17 lessons written for hair pulling</td><td>Structured program</td><td>3-module HRT course</td><td>Course sold separately{cite('skinaware')}</td></tr>
   <tr><th scope="row">Tracking</th><td>Urge and pull logs, check-ins, recovery-aware streaks, private regrowth photos</td><td>Self-monitoring</td><td>Detailed logging, widgets</td><td>Automatic + manual</td></tr>
-  <tr><th scope="row">Price</th><td><strong>7 days free, then A$199.99/year</strong> (US$139.99, early bird), A$249.99/year or A$26.99/month</td><td>US$60–90 per week{cite('skinaware')}, which is US$3,120 or more over a year</td><td>Free core; premium US$5.99/month or US$34.99/year{cite('skinaware')}</td><td>US$169 bracelet; HRT content extra{cite('skinaware')}</td></tr>
+  <tr><th scope="row">Price</th><td><strong>30 days free, then A$199.99/year</strong> (US$139.99, early bird), A$249.99/year or A$26.99/month</td><td>US$60–90 per week{cite('skinaware')}, which is US$3,120 or more over a year</td><td>Free core; premium US$5.99/month or US$34.99/year{cite('skinaware')}</td><td>US$169 bracelet; HRT content extra{cite('skinaware')}</td></tr>
   <tr><th scope="row">Free option</th><td>One full meditation free on <a href="/#listen">trichreset.com</a></td><td>No free tier{cite('skinaware')}</td><td>Yes, core logging</td><td>App logging free</td></tr>
   <tr><th scope="row">Real therapist</th><td>No</td><td>Yes</td><td>No</td><td>No</td></tr>
   <tr><th scope="row">Detects pulling automatically</th><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
@@ -596,7 +596,7 @@ NAV = '''<header class="nav dark-zone" id="nav">
       <a href="/learn">Learn</a>
       <a href="/#pricing">Pricing</a>
     </nav>
-    <a class="btn btn-primary nav-cta" href="{play}">Start 7 days free</a>
+    <a class="btn btn-primary nav-cta" href="{play}">Start 30 days free</a>
   </div>
 </header>'''
 

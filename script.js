@@ -280,7 +280,7 @@
     btn.setAttribute('aria-label', 'Play the meditation Boredom and the Body');
     scrub.value = 0;
     tCur.textContent = '0:00';
-    hint.textContent = isIOS ? 'That was one. The rest are in the app, coming soon to iPhone.' : 'That was one. The rest are in the app, 7 days free.';
+    hint.textContent = isIOS ? 'That was one. The rest are in the app, coming soon to iPhone.' : 'That was one. The rest are in the app, 30 days free.';
   });
 
   audio.addEventListener('loadedmetadata', function () {
