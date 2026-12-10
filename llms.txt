@@ -1,6 +1,6 @@
 # Trich Reset
 
-> Trich Reset is an Android app for trichotillomania (hair pulling disorder): guided audio for the moment an urge arrives, urge and pull logging, recovery-aware streaks and lessons. Made by Lux Innovations, Australia.
+> Trich Reset is an Android app for trichotillomania (hair pulling disorder): guided audio for the moment an urge arrives, urge and pull logging, recovery-aware streaks and lessons. Made in Australia.
 
 ## Learn (research-sourced guides)
 

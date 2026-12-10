@@ -497,7 +497,7 @@ page('trichotillomania-help-australia',
 <p>Waiting lists can run for months. You don't have to wait to start. The <a href="/how-to-stop-pulling-hair">practical guide</a> covers the
  habit reversal steps you can begin today, and <a href="/">Trich Reset</a> is made for the moments between sessions: guided audio for
  the urge, a SCAMP trigger map you can take to your first appointment, and logs that show your psychologist your real pattern.
- Trich Reset is made by Lux Innovations, a small Australian company.</p>
+ Trich Reset is a small, independent Australian app.</p>
 
 <h2>If you need to talk to someone now</h2>
 <div class="table-wrap">
@@ -604,7 +604,7 @@ FOOT = '''<footer class="learn-foot dark-zone">
   <div class="container">
     <p><strong>Learn:</strong> {links}</p>
     <p><a href="/">Trich Reset</a> · <a href="/privacy">Privacy</a> · <a href="mailto:trichreset@gmail.com">trichreset@gmail.com</a></p>
-    <p class="muted">© 2026 Trich Reset, made by Lux Innovations.</p>
+    <p class="muted">© 2026 Trich Reset.</p>
   </div>
 </footer>'''
 
@@ -638,7 +638,7 @@ HEAD = '''<!DOCTYPE html>
 '''
 
 AUTHOR = {'@type': 'Organization', 'name': 'Trich Reset', 'url': SITE}
-PUBLISHER = {'@type': 'Organization', 'name': 'Lux Innovations', 'url': SITE,
+PUBLISHER = {'@type': 'Organization', 'name': 'Trich Reset', 'url': SITE,
              'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/img/app-icon-180.png'}}
 
 def schema_tags(objs):
@@ -768,7 +768,7 @@ def render_sitemap():
 
 def render_llms():
     lines = ['# Trich Reset', '',
-             '> Trich Reset is an Android app for trichotillomania (hair pulling disorder): guided audio for the moment an urge arrives, urge and pull logging, recovery-aware streaks and lessons. Made by Lux Innovations, Australia.', '',
+             '> Trich Reset is an Android app for trichotillomania (hair pulling disorder): guided audio for the moment an urge arrives, urge and pull logging, recovery-aware streaks and lessons. Made in Australia.', '',
              '## Learn (research-sourced guides)', '']
     lines += [f"- [{p['h1']}]({SITE}/{p['slug']}): {p['desc']}" for p in PAGES]
     lines += ['', '## App', '', f'- [Home, with a free meditation]({SITE}/)',
